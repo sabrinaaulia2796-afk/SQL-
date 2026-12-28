@@ -1,16 +1,13 @@
 # SQL CHECK, SQL DEFAULT, SQL CREATE INDEX 
-
-  ---
-date: 2026-12-24T09:00:00+07:00
-
-title: SQL CHECK, SQL DEFAULT, SQL CREATE INDEX 
-
-group: 3C
-sorts: 1
-
-terms: programing
-
-owner: Sabrina Aulia Hafazah
+| Properti | Nilai |
+| :--- | :--- |
+| date | 2026-12-27 |
+| title | SQL CHECK, SQL DEFAULT, SQL CREATE INDEX |
+| group | 3C |
+| sorts | 1 |
+| terms | "programing" |
+| owner | Sabrina Aulia Hafazah |
+| description | Penjelasan SQL CHECK, DEFAULT, dan CREATE INDEX |
 
 description: dokumentasi mengenai SQL CHECK, DEFAULT, dan CREATE INDEX
 ---
